@@ -8,7 +8,7 @@ You will need to setup :
  - Grafana if you want some visualization
 
 
-### [SSH Frontend](SSH\ Frontend)
+### [SSH Frontend](SSH_Frontend)
  - Repo environnement
  - Setup crontab
  - Firmware
