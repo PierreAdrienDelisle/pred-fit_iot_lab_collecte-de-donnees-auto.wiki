@@ -8,17 +8,17 @@ You will need to setup :
  - Grafana if you want some visualization
 
 
-### [SSH Frontend](SSH Frontend)
+### [SSH Frontend](SSH_Frontend)
  - Repo environnement
  - Setup crontab
  - Firmware
 
-### [Monitoring Profile](Monitoring Profile)
+### [Monitoring Profile](Monitoring_Profile)
  - Where to create
  - Parameters needed
  - How to use
 
-### [InfluxDB database](InfluxDB database)
+### [InfluxDB database](InfluxDB_database)
  - How to install
  - How to use
  - Push data
